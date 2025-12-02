@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple One Page Website</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    body { background: #f5f5f5; color: #222; }
+
+    header {
+      padding: 3rem 1rem;
+      text-align: center;
+      background: linear-gradient(135deg, #6366f1, #8254ff);
+      color: #fff;
+    }
+
+    header h1 { font-size: 2.2rem; font-weight: 700; }
+    header p { margin-top: 0.5rem; font-size: 1.1rem; opacity: 0.9; }
+
+    section { padding: 2.5rem 1rem; max-width: 900px; margin: auto; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      background: #4f46e5;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn:hover { background: #362fcc; }
+
+    .card {
+      background: #fff;
+      padding: 1.8rem;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: 1.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      margin-top: 2rem;
+      background: #eee;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Build Websites Using ChatGPT</h1>
+    <p>This simple demo webpage was created in seconds using AI.</p>
+    <a class="btn" href="#about">Learn How</a>
+  </header>
+
+  <section id="about">
+    <div class="card">
+      <h2>How This Works</h2>
+      <p>ChatGPT can generate clean, responsive HTML, CSS, and JS for your projects.  
+      You describe what you want, and it writes the entire code for you.</p>
+
+      <ul style="margin-top:1rem; line-height:1.8;">
+        <li>✓ Create websites without coding knowledge</li>
+        <li>✓ Get templates, designs, and full projects instantly</li>
+        <li>✓ Edit anything by just describing the change</li>
+        <li>✓ Export and host anywhere (Netlify, GitHub, etc.)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Why Use AI for Web Development?</h2>
+      <p>It's fast. It's simple. And it removes all your overthinking.</p>
+      <p>You focus on ideas, ChatGPT takes care of the typing.</p>
+    </div>
+
+    <div class="card">
+      <h2>Create Your First Website</h2>
+      <p>Just ask ChatGPT:</p>
+      <pre style="background:#eee; padding:1rem; border-radius:8px; overflow:auto;">
+"Create a simple one-page website with a header, features section, and footer."
+      </pre>
+      <a class="btn" href="#">Try It Yourself</a>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 Your Demo Website • Created with ChatGPT
+  </footer>
+
+</body>
+</html>
